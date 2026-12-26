@@ -779,7 +779,7 @@ const inClay=()=>{if(!(CLAY.on&&CLAY.room=='clay')){closeClay();openClay()}if(ta
 const lumps=()=>CLAY.L.length,where=()=>CLAY.L.map(l=>l.tp.map(v=>v.toFixed(2)).join()).join(';'),shapeOf=()=>CLAY.L.map(l=>l.s.map(v=>v.toFixed(2)).join()).join(';'),mv=(a,b)=>a!=b&&!cd,far=()=>document.querySelector('#body input[aria-label="how far"]');
 let doors=0,saves=0;
 const LESSON={hello:[
- {s:'welcome to OddPaint. this tutorial covers the basics.',b:'hello?'},
+ {s:'welcome to OddPaint. this tutorial covers the basics.',b:'start'},
  {s:'draw a line on the picture.',go(){setTool('scratch')},t:()=>$('#stage'),u:()=>undo.at(-1),ok:(a,b)=>a!==b&&!drag},
  {s:'now click an eye to add it.',go(){openTab('bits')},t:()=>tab=='bits'?fold('eyes','plate eye'):tabB('bits'),u:()=>objs.length,ok:(a,b)=>b>a},
  {s:'drag the eye somewhere else.',go(){setTool('move')},t:()=>$('#stage'),u:()=>objs.map(o=>[o.x|0,o.y|0]).join(),ok:(a,b)=>a!=b&&!drag},
@@ -792,7 +792,7 @@ const LESSON={hello:[
  {s:'everything is frozen. press freeze again to restart it.',hi:1,t:()=>$('#freeze'),ok:()=>!frozen},
  {s:'press print it, then everything. this makes the effect a permanent part of the picture.',hi:1,t:()=>inP('#prm','everything')||$('#print'),u:()=>undo.at(-1),ok:(a,b)=>a!==b&&!Object.keys(fx).length},
  {s:'draw on top. new lines are not affected by the printed effect, so you can add effects in layers.',go(){setTool('scratch')},t:()=>$('#stage'),u:()=>undo.at(-1),ok:(a,b)=>a!==b&&!drag},
- {s:'nuke it clears everything. undo brings it back.',b:'sorry',t:()=>$('#nuke')},
+ {s:'nuke it clears everything. undo brings it back.',b:'next',t:()=>$('#nuke')},
  {s:'those are the basics. OddPaint also has hidden features.',b:'next'},
  {s:'typing certain words adds things to the picture. clicking the OddPaint name seven times opens an extra panel.',b:'ok',t:()=>$('#logo')},
  {s:'this tutorial makes a head in the 3d editor.',b:'start',next:'body'}],
@@ -842,12 +842,12 @@ out:[
  {s:'type the word door.',u:()=>doors,ok:(a,b)=>b>a},
  {s:'typing hidden words adds objects. now press save.',hi:1,t:()=>$('#save'),u:()=>saves,ok:(a,b)=>b>a},
  {s:'the picture is saved to your computer.',b:'finish'},
- {s:'that was the last tutorial. open them again from the helper.',b:'goodnight'}]};
+ {s:'that was the last tutorial. open them again from the helper.',b:'finish'}]};
 let GUIDE=LESSON.hello;
 function guide(on=true,ls='hello'){if(GD){clearInterval(GD.iv);GD.box.remove();GD.cv.remove();GD=null}if(!on){try{localStorage.setItem('oddpaint.met','1')}catch(e){}SPN.next=performance.now()+60e3;return}if(frozen)freeze();if(CLAY.on)closeClay();spoonOn(true);tipOff();GUIDE=LESSON[ls];const box=div('r guide'),cv=mk(2,2);box.id='guide';box.setAttribute('role','status');cv.id='ring';document.body.append(cv,box);GD={i:-1,box,cv,iv:0,n:0,ls};GD.iv=setInterval(guideTick,130);guideGo(0)}
 function guideDone(){const d=DONE();if(!d.includes(GD.ls))try{localStorage.setItem('oddpaint.done',JSON.stringify([...d,GD.ls]))}catch(e){}}
 function guideGo(i){if(!GD)return;if(i>=GUIDE.length){guideDone();guide(false);play('voice',W/2,4,70);return}const s=GUIDE[GD.i=i],b=GD.box,deep=Object.keys(LESSON).indexOf(GD.ls);try{s.go?.()}catch(e){console.warn(e)}GD.v=s.u?.();GD.t=performance.now();GD.el=null;b.replaceChildren();const txt=div('say2');penned(txt,s.s,13,280,'#070606');const r=div('row');if(s.b)r.append(btn(s.b,()=>{play('plop',200,W/2);if(s.next){guideDone();guide(true,s.next)}else guideGo(GD.i+1)}));else r.append(btn('skip step',()=>guideGo(GD.i+1),'r',9));if(s.next)r.append(btn('close',()=>{guideDone();guide(false)},'r',9));else if(i<GUIDE.length-1)r.append(btn('close tutorial',()=>{play('suck',.4);guide(false)},'r',9));txt.append(r);b.append(txt);b.style.rotate=((i%2?1:-1)*(.6+i*.05+deep*.4)).toFixed(2)+'deg';roughAll(b);rough(b);place_();spoonVoice(s.s.split(' ').length);if(deep||i>12)play('swell',44+i-deep*4,1.2)}
-function place_(){const s=GUIDE[GD.i],r=$('#stage').getBoundingClientRect(),b=GD.box,w=b.offsetWidth,h=b.offsetHeight;b.style.left=cl(r.left+r.width/2-w/2+30,84,innerWidth-w-8)+'px';b.style.top=cl(s.hi?r.top-6:r.bottom-h*.35,8,innerHeight-h-8)+'px'}
+function place_(){const s=GUIDE[GD.i],r=$('#stage').getBoundingClientRect(),b=GD.box,w=b.offsetWidth,h=b.offsetHeight;b.style.left=cl(r.left+r.width/2-w/2+30,84,innerWidth-w-8)+'px';b.style.top=cl(s.hi||PUP.on||PS?r.top-6:r.bottom-h*.35,8,innerHeight-h-8)+'px'}
 function guideTick(){if(!GD)return;const s=GUIDE[GD.i];GD.n++;if(GD.n%4==0)place_();let ok=false;try{ok=!s.b&&performance.now()-GD.t>450&&s.ok(GD.v,s.u?.())}catch(e){}if(ok){play('glorp',160,W/2,.4);return guideGo(GD.i+1)}
  const c=GD.cv,x=c.getContext('2d');if(c.width!=innerWidth||c.height!=innerHeight){c.width=innerWidth;c.height=innerHeight}x.clearRect(0,0,c.width,c.height);const el=s.t?.();if(!el)return;if(GD.el!==el){GD.el=el;if(el.closest('#body')){const B=$('#body'),q=el.getBoundingClientRect(),p=B.getBoundingClientRect();if(q.height<p.height)B.scrollTop+=q.top+q.height/2-p.top-p.height/2}}const q=el.getBoundingClientRect(),r=RNG(GD.n%5*13+GD.i),big=q.width>240,p=[],pad=big?4:11;for(let i=0;i<22;i++){const a=i/22*TAU;p.push([q.left+q.width/2+Math.cos(a)*(q.width/2+pad)*(big?1:1.12),q.top+q.height/2+Math.sin(a)*(q.height/2+pad)*(big?1:1.12)])}if(!big){ink(x,r,p,{w:9,col:'#070606',n:2,j:5});ink(x,r,p,{w:4.5,col:'#ffe21e',n:2,j:4});const g=GD.box.getBoundingClientRect(),A=[g.left+g.width/2,g.top+(q.top<g.top?0:g.height)],B=[q.left+q.width/2,q.top+q.height/2],d=Math.hypot(B[0]-A[0],B[1]-A[1]),k=Math.max(.2,1-(Math.max(q.width,q.height)/2+26)/d),E=[A[0]+(B[0]-A[0])*k,A[1]+(B[1]-A[1])*k],M=[(A[0]+E[0])/2+(r()-.5)*30,(A[1]+E[1])/2-34],a=Math.atan2(E[1]-M[1],E[0]-M[0]);if(d>120)for(const[w,col]of[[8,'#070606'],[3.6,'#ffe21e']]){ink(x,RNG(GD.n%5+3),[A,M,E],{w,col,n:2,j:3,close:false});ink(x,RNG(GD.n%5+4),[[E[0]-Math.cos(a-.5)*22,E[1]-Math.sin(a-.5)*22],E,[E[0]-Math.cos(a+.5)*22,E[1]-Math.sin(a+.5)*22]],{w,col,n:2,j:2,smooth:false,close:false})}}}
 // ---------- nuke ----------
