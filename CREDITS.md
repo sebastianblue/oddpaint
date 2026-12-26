@@ -144,3 +144,15 @@ The puppet mouths were cut from reference sheets supplied by the site owner. The
 | flash cards | Speech sound cue cards marked Adventures in Speech Pathology |
 | red | "Speech Sounds Articulation Mouth Clip Art A-Z", maker not known |
 | purple, ink, flat | Lip sync charts, makers not known |
+
+## TempleOS
+
+The temple tab is rebuilt from the source code of TempleOS by Terry A. Davis, which its own documentation calls "free and public domain". Source: [cia-foundation/TempleOS](https://github.com/cia-foundation/TempleOS)
+
+| Piece | Original file |
+|---|---|
+| 8x8 letters | Kernel/FontStd.HC, which came from FreeDOS (public domain) |
+| Random words | Adam/God/Vocab.DD, with some words removed |
+| Random doodle | Adam/God/GodDoodle.HC |
+| Random song | Adam/God/GodSong.HC |
+| 16 colours | Adam/Gr/GrPalette.HC |
