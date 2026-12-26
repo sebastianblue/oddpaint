@@ -132,3 +132,15 @@ Museum and Wikimedia pictures below are public domain or CC0. The GIFs were save
 | sheet ghost | [GeoCities GIF](https://web.archive.org/web/20090808000839/http://geocities.com/dragons_mojo/hauntedindianaSTU.html) | archived web page |
 | swimming octopus | [GeoCities GIF](https://web.archive.org/web/20091027182021/http://www.geocities.com/orioli_dr/SEA.html) | archived web page |
 | lounging octopus | [GeoCities GIF](https://web.archive.org/web/20091027010718/http://www.geocities.com/Athens/Atrium/5924/mollusks.htm) | archived web page |
+
+## Puppet mouths
+
+The puppet mouths were cut from reference sheets supplied by the site owner. These are not public domain, and the rights belong to their makers.
+
+| Mouth set | Source |
+|---|---|
+| photo | Lip shape photographs, © 2006 LIPREAD, www.lipread.com.au |
+| worksheet | "Letter Sounds" sheet, © 2023 LessonPix, Inc, all rights reserved |
+| flash cards | Speech sound cue cards marked Adventures in Speech Pathology |
+| red | "Speech Sounds Articulation Mouth Clip Art A-Z", maker not known |
+| purple, ink, flat | Lip sync charts, makers not known |
