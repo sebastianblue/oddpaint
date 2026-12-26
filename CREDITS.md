@@ -93,3 +93,42 @@ Museum and Wikimedia pictures below are public domain or CC0. The GIFs were save
 | winged child | [Head of an Angel](https://clevelandart.org/art/1989.154) | CC0 |
 | dropped bird | [Hare, Spoonbill, and Fish](https://clevelandart.org/art/1916.1001) | CC0 |
 | spoon | [Spoon with Fish-Tail Design](https://clevelandart.org/art/1918.508) | CC0 |
+| metal fist | [Jousting Glove (Main-de-Fer Gauntlet)](https://clevelandart.org/art/1916.1511.1) | CC0 |
+| long glove | [Archer's Glove (left)](https://clevelandart.org/art/1921.401.a) | CC0 |
+| hare head | [Head of a Hobbyhorse (korèdugaso)](https://clevelandart.org/art/1935.307) | CC0 |
+| screaming mask | [Head in Mouth of Snake](https://clevelandart.org/art/1948.356) | CC0 |
+| bat pot | [Big-Eared Brown Bat Vessel](https://clevelandart.org/art/2005.6) | CC0 |
+| stone frog | [Statue of Heqat, the Frog Goddess](https://clevelandart.org/art/1976.5) | CC0 |
+| blue frog | [Frog Amulet](https://clevelandart.org/art/1980.123) | CC0 |
+| wooden fish | [Gold Weight (abrammuo): Fish](https://clevelandart.org/art/1961.399) | CC0 |
+| lobster | [Lobster](https://clevelandart.org/art/1987.6) | CC0 |
+| red monkey | [Monkey](https://clevelandart.org/art/1924.350) | CC0 |
+| bone doll | [Doll](https://clevelandart.org/art/1996.267.2) | CC0 |
+| open shell | [Ritual conch shell](https://clevelandart.org/art/1977.176.c) | CC0 |
+| spiky shell | [Conch Shell Trumpet Vessel](https://clevelandart.org/art/1966.127) | CC0 |
+| little shoe | [Box in Form of Shoe](https://clevelandart.org/art/1940.133) | CC0 |
+| two shoes | [Pair of Shoes](https://clevelandart.org/art/1932.650) | CC0 |
+| snail dish | [Box in the Form of a Snail](https://clevelandart.org/art/1983.46.1.a) | CC0 |
+| jade rabbit | [Rabbit](https://clevelandart.org/art/1966.449) | CC0 |
+| claw candle | [Inkwell and Candlestick with the Infant Hercules Killing the Serpents](https://clevelandart.org/art/1954.798) | CC0 |
+| dog jug | [Monkey-Shaped Aryballos (Oil Vessel)](https://clevelandart.org/art/1991.50) | CC0 |
+| clay bird | [Figurine - Rooster](https://clevelandart.org/art/1933.185) | CC0 |
+| red television | [File:Television (24317809993).jpg](https://commons.wikimedia.org/wiki/File:Television_(24317809993).jpg) | CC0 |
+| shop television | [File:大同牌電視機.jpg](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%90%8C%E7%89%8C%E9%9B%BB%E8%A6%96%E6%A9%9F.jpg) | CC0 |
+| static television | [File:TV noise.jpg](https://commons.wikimedia.org/wiki/File:TV_noise.jpg) | Public domain |
+| ear | [File:Gray904.png](https://commons.wikimedia.org/wiki/File:Gray904.png) | Public domain |
+| other ear | [File:Gray904 color.png](https://commons.wikimedia.org/wiki/File:Gray904_color.png) | Public domain |
+| long tongue | [File:The Tongue.jpg](https://commons.wikimedia.org/wiki/File:The_Tongue.jpg) | Public domain |
+| wide open | [File:Detailed view of the inside of the human mouth.jpg](https://commons.wikimedia.org/wiki/File:Detailed_view_of_the_inside_of_the_human_mouth.jpg) | CC0 |
+| black telephone | [File:Rotary dial Telephone black.jpg](https://commons.wikimedia.org/wiki/File:Rotary_dial_Telephone_black.jpg) | CC0 |
+| crank telephone | [File:Siemens ZBSA24 antique rotary telephone 1920s Nemat Zadeh Mohammad.jpg](https://commons.wikimedia.org/wiki/File:Siemens_ZBSA24_antique_rotary_telephone_1920s_Nemat_Zadeh_Mohammad.jpg) | CC0 |
+| inner ear | [File:Sobo 1911 785.png](https://commons.wikimedia.org/wiki/File:Sobo_1911_785.png) | Public domain |
+| beating heart | [GeoCities GIF](https://web.archive.org/web/20090902011900/http://geocities.com/rn_consult/health_news.htm) | archived web page |
+| the rabbit | [GeoCities GIF](https://web.archive.org/web/20090829045221/http://geocities.com/poohkasrabbitrescue/Volunteering.html) | archived web page |
+| fire bowl | [GeoCities GIF](https://web.archive.org/web/20091027011800/http://geocities.com/dragonworm_smaug/) | archived web page |
+| candle | [GeoCities GIF](https://web.archive.org/web/20091027074357/http://www.geocities.com/rshambles/memorypage.html) | archived web page |
+| ringing phone | [GeoCities GIF](https://web.archive.org/web/20091027023158/http://mx.geocities.com/cne_cen/index.html) | archived web page |
+| bleeding ear | [GeoCities GIF](https://web.archive.org/web/20090822021626/http://geocities.com/creepsylvania/assblaster.html) | archived web page |
+| sheet ghost | [GeoCities GIF](https://web.archive.org/web/20090808000839/http://geocities.com/dragons_mojo/hauntedindianaSTU.html) | archived web page |
+| swimming octopus | [GeoCities GIF](https://web.archive.org/web/20091027182021/http://www.geocities.com/orioli_dr/SEA.html) | archived web page |
+| lounging octopus | [GeoCities GIF](https://web.archive.org/web/20091027010718/http://www.geocities.com/Athens/Atrium/5924/mollusks.htm) | archived web page |
